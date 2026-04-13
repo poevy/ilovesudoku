@@ -1,0 +1,11 @@
+services:
+  i-love-sudoku:
+    image: i-love-sudoku
+    build: .
+    restart: always
+    mem_limit: 256m
+    cpus: 0.25
+    environment:
+      - TERM=xterm
+    ports:
+      - "47125:5000"

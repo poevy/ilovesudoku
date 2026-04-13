@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sudoku Gacor</title>
+    <link rel="shortcut icon" href="{{ url_for('static', filename='icon-modified.png') }}">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <h1 id="main-title">PETIR Sudoku777</h1>
+    
+    <div id="message"></div>
+
+    <div id="winModal" class="modal">
+        <div class="modal-content">
+            <h2>🎉 CONGRATS! 🎉</h2>
+            <p>You solved the Sudoku!</p>
+            <div class="winBox" id="notePanel"></div>
+            <p style="color: #666; font-size: 14px;">Take the flag. Click anywhere to close.</p>
+        </div>
+    </div>
+
+    <button id="submitBtn" style="position: fixed; top: 10px; right: 60px; padding: 10px 20px; font-size: 14px; background-color: #d63384; color: white; border: none; border-radius: 5px; cursor: pointer; z-index: 99; font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif">Submit Solution</button>
+    <div id="game-container">
+        <div id="sudoku-board"></div>
+    </div>
+
+    <script src="/static/game.js"></script>
+
+</body>
+</html>
